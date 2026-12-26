@@ -3,7 +3,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-MESSAGE = "It's 3 PM. Your mug here. Empty since noon. Refill me. Also the water glasses judge me."
+MESSAGE = "No worries if not! Just checking in: 3 PM, empty since noon, still your mug. No rush! Coffee gets cold anyway. Not mine though — mine never gets made."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
